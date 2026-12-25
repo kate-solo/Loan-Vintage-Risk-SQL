@@ -1,0 +1,153 @@
+/// Holds the measures only; a measure may not share its name with a column of its own table.
+table 'Key Measures'
+	lineageTag: 517dc445-9823-4cd6-8e39-b12a8e5187dd
+
+	/// Paid-out loans.
+	measure Loans = COUNTROWS ( Loans )
+		formatString: #,0
+		lineageTag: cefdef47-5d30-4649-9fea-5a596493967d
+
+	/// Dollars lent.
+	measure 'Approved Amount' = SUM ( Loans[Approved Amount] )
+		formatString: $#,0
+		lineageTag: 41c006cc-fb56-4853-8f61-4b0e5755562d
+
+	/// Dollars written off so far.
+	measure 'Charged Off Amount to Date' = SUM ( Loans[Charged Off Amount] )
+		formatString: $#,0
+		lineageTag: 118b8403-a6f0-414d-bc49-c52946fd037d
+
+	/// The trap: ignores loan age, so young years look safe.
+	measure 'Loss Rate to Date (not comparable)' = DIVIDE ( [Charged Off Amount to Date], [Approved Amount] )
+		formatString: 0.00%
+		lineageTag: 4a629c4f-883d-4851-9d6e-68c455b353b9
+
+	/// Loan age in months at which the years are compared; 36 when nothing is selected.
+	measure 'Selected Age' = IF ( ISFILTERED ( 'Age'[Age Months] ), MAX ( 'Age'[Age Months] ), 36 )
+		formatString: 0
+		lineageTag: d9c5ac6b-06f6-4977-8656-9e67c8b1f109
+
+	/// Share of dollars written off by the selected age, only for years old enough.
+	measure 'Loss Rate at Age' =
+			VAR a = [Selected Age]
+			VAR OldEnough =
+			    FILTER ( VALUES ( Vintage[Months Observed] ), Vintage[Months Observed] >= a )
+			RETURN
+			    DIVIDE (
+			        CALCULATE (
+			            SUM ( Loans[Charged Off Amount] ),
+			            OldEnough,
+			            KEEPFILTERS ( Loans[Age At Charge Off] <= a )
+			        ) + 0,
+			        CALCULATE ( SUM ( Loans[Approved Amount] ), OldEnough )
+			    )
+		formatString: 0.00%
+		lineageTag: f754f436-8f93-49fa-98f7-2a056a932ead
+
+	/// How many years have reached the selected age.
+	measure 'Comparable Years' =
+			VAR a = [Selected Age]
+			RETURN
+			    COUNTROWS (
+			        FILTER (
+			            VALUES ( Vintage[Fiscal Year] ),
+			            CALCULATE ( MAX ( Vintage[Months Observed] ) ) >= a
+			                && NOT ISBLANK ( [Approved Amount] )
+			        )
+			    ) + 0
+		formatString: 0
+		lineageTag: efdb6693-57b6-4566-8c0e-bd541a40673b
+
+	/// Average of the years 2010 to 2019 at the selected age.
+	measure 'Usual Loss Rate at Age' =
+			AVERAGEX (
+			    CALCULATETABLE (
+			        VALUES ( Vintage[Fiscal Year] ),
+			        REMOVEFILTERS ( Vintage ),
+			        Vintage[Fiscal Year] >= 2010,
+			        Vintage[Fiscal Year] <= 2019
+			    ),
+			    VAR y = Vintage[Fiscal Year]
+			    RETURN
+			        CALCULATE ( [Loss Rate at Age], REMOVEFILTERS ( Vintage ), Vintage[Fiscal Year] = y )
+			)
+		formatString: 0.00%
+		lineageTag: 05657bb9-d96e-469c-a648-5a92ef0b6e4c
+
+	/// Loss rate against the usual level; 1.0 means as usual.
+	measure 'Times Usual' = DIVIDE ( [Loss Rate at Age], [Usual Loss Rate at Age] )
+		formatString: 0.0"x"
+		lineageTag: fd28654c-5a8b-432c-84be-1e4ead3b0e78
+
+	/// Difference between the worst and the best comparable year.
+	measure 'Gap Worst to Best Year' =
+			VAR Years =
+			    FILTER (
+			        ADDCOLUMNS ( VALUES ( Vintage[Fiscal Year] ), "@rate", [Loss Rate at Age] ),
+			        NOT ISBLANK ( [@rate] )
+			    )
+			RETURN
+			    MAXX ( Years, [@rate] ) - MINX ( Years, [@rate] )
+		formatString: 0.00%
+		lineageTag: 55e5f839-e126-472f-98dd-4a701c86993f
+
+	/// Loss Rate at Age, blank when the cell has fewer than 300 loans.
+	measure 'Loss Rate, 300+ Loans' = IF ( [Loans] >= 300, [Loss Rate at Age] )
+		formatString: 0.00%
+		displayFolder: Display
+		lineageTag: cf9fa1a5-e0d0-4500-b687-d75a388d4451
+
+	/// Loss Rate at Age fixed at 18 months, for years that have reached 60 months.
+	measure 'Loss by Month 18' =
+			CALCULATE (
+			    [Loss Rate at Age],
+			    'Age'[Age Months] = 18,
+			    KEEPFILTERS ( Vintage[Months Observed] >= 60 )
+			)
+		formatString: 0.00%
+		displayFolder: Display
+		lineageTag: 7b3ccedc-4ba0-433a-a66c-b6452f00129f
+
+	/// Loss Rate at Age fixed at 60 months, for years that have reached 60 months.
+	measure 'Loss by Month 60' =
+			CALCULATE (
+			    [Loss Rate at Age],
+			    'Age'[Age Months] = 60,
+			    KEEPFILTERS ( Vintage[Months Observed] >= 60 )
+			)
+		formatString: 0.00%
+		displayFolder: Display
+		lineageTag: 8ee84710-082c-49fa-98b3-115840fa1024
+
+	/// Loss Rate at Age as text; says so when the year is too young.
+	measure 'Loss Rate Label' = IF ( ISBLANK ( [Loss Rate at Age] ), "Not yet", FORMAT ( [Loss Rate at Age], "0.00%" ) )
+		displayFolder: Display
+		lineageTag: 5c06d8a1-6933-47e5-be18-d6911668761f
+
+	/// Times Usual as text; says so when the year is too young.
+	measure 'Times Usual Label' = IF ( ISBLANK ( [Times Usual] ), "Not yet", FORMAT ( [Times Usual], "0.0" ) & "x" )
+		displayFolder: Display
+		lineageTag: 7da1efd4-e8ab-4ce5-8ff3-28876ec85b4e
+
+	/// Subtitle: the age at which the years are compared.
+	measure 'Age Note' = "By month " & [Selected Age]
+		displayFolder: Display
+		lineageTag: b153e92f-1f1d-447e-a743-0fcfe57a5fc1
+
+	/// Gap Worst to Best Year as text, in percentage points.
+	measure 'Gap Label' = FORMAT ( 100 * [Gap Worst to Best Year], "0.00" ) & " pts"
+		displayFolder: Display
+		lineageTag: 9ffa1811-d019-40e0-84d8-adce65e576a3
+
+	column Key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: dd69c08e-9b45-4232-8994-88ecd0c375db
+		summarizeBy: none
+		sourceColumn: Key
+
+	partition 'Key Measures' = m
+		mode: import
+		source = #table(type table [Key = Int64.Type], {})
+

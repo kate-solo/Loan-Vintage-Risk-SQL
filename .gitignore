@@ -10,3 +10,5 @@ INTERVIEW.md
 .DS_Store
 .user.yml
 dbt_internal_packages/
+# Power BI local state
+**/.pbi/

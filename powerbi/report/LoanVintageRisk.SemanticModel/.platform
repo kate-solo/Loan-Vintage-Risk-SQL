@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "LoanVintageRisk"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ac6e42fb-516e-4ce5-a748-12d7750d1cf0"
+  }
+}

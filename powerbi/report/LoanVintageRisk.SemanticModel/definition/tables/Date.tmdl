@@ -1,0 +1,58 @@
+/// One row per day; the approval date. Marked as the date table.
+table Date
+	lineageTag: 70287db7-8dcc-43cd-95b0-d7714c3b1971
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: 4745ad13-4b26-4452-b5fb-cce56d6b98fb
+		summarizeBy: none
+		sourceColumn: Date
+
+	column 'Calendar Year'
+		dataType: int64
+		formatString: 0
+		lineageTag: 20710e67-bf60-4149-a6fa-c56ad257db52
+		summarizeBy: none
+		sourceColumn: Calendar Year
+
+	column 'Month Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: aaefc8bd-2446-486a-b200-2164738c6f64
+		summarizeBy: none
+		sourceColumn: Month Number
+
+	column Month
+		dataType: string
+		lineageTag: ad134f09-ce4e-41aa-ad43-a887f38bd1b8
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Number'
+
+	column 'Fiscal Year Of Date'
+		dataType: int64
+		formatString: 0
+		lineageTag: d639ca6d-b493-4f72-ba3a-fae0e0b2b80b
+		summarizeBy: none
+		sourceColumn: Fiscal Year Of Date
+
+	column 'Fiscal Quarter'
+		dataType: int64
+		formatString: 0
+		lineageTag: 258b3d12-1432-434d-82d8-2d3058ca5db7
+		summarizeBy: none
+		sourceColumn: Fiscal Quarter
+
+	partition Date = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Date.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"Calendar Year", Int64.Type}, {"Month Number", Int64.Type}, {"Month", type text}, {"Fiscal Year Of Date", Int64.Type}, {"Fiscal Quarter", Int64.Type}})
+				in
+				    Typed
+

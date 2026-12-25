@@ -1,0 +1,16 @@
+relationship 'Loans to Vintage'
+	fromColumn: Loans.'Fiscal Year'
+	toColumn: Vintage.'Fiscal Year'
+
+relationship 'Loans to Sector'
+	fromColumn: Loans.'Sector Key'
+	toColumn: Sector.'Sector Key'
+
+relationship 'Loans to Loan Type'
+	fromColumn: Loans.'Loan Type Key'
+	toColumn: 'Loan Type'.'Loan Type Key'
+
+relationship 'Loans to Date'
+	fromColumn: Loans.'Approval Date'
+	toColumn: Date.Date
+

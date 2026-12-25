@@ -1,0 +1,27 @@
+/// Loan age in months, 0 to 120; not related to any table.
+table Age
+	lineageTag: 72827ec3-0b28-4c9d-97f4-449bbd6f0f79
+
+	column 'Age Months'
+		dataType: int64
+		formatString: 0
+		lineageTag: 54620813-12eb-4ccd-bcfd-630ac3289970
+		summarizeBy: none
+		sourceColumn: Age Months
+
+	column 'Age Years'
+		dataType: int64
+		formatString: 0
+		lineageTag: ed55d25d-e423-45c6-94ed-4d7cba8b057e
+		summarizeBy: none
+		sourceColumn: Age Years
+
+	partition Age = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Age.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Age Months", Int64.Type}, {"Age Years", Int64.Type}})
+				in
+				    Typed
+

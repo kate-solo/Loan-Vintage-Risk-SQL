@@ -53,7 +53,13 @@ stg_loans ─► fct_loan        one row per loan that was paid out
 
 Queries worth opening: [`vintage_curve.sql`](models/analysis/vintage_curve.sql) (cumulative loss by age), [`when_was_it_visible.sql`](models/analysis/when_was_it_visible.sql), [`early_signal_by_segment.sql`](models/analysis/early_signal_by_segment.sql).
 
-Power BI report: in progress. Model, measures and expected values are in [`powerbi/`](powerbi/MODEL.md).
+## Power BI report
+
+[![First page of the Power BI report at different loan ages; by month 36 fiscal year 2023 is the worst year](docs/powerbi-demo.gif)](docs/powerbi-1.png)
+
+Open `powerbi/report/LoanVintageRisk.pbix` in Power BI Desktop: the data is inside. To use the project version, open `powerbi/report/LoanVintageRisk.pbip`, set the `DataFolder` parameter to your local `powerbi/data/` folder and refresh.
+
+More pages: [segments](docs/powerbi-2.png), [early signs](docs/powerbi-3.png). Model, measures and checks: [`powerbi/`](powerbi/MODEL.md), [notes](powerbi/REPORT_NOTES.md).
 
 ## How it was checked
 

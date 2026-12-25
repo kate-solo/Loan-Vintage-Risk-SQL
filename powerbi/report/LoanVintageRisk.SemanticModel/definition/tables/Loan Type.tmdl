@@ -1,0 +1,77 @@
+/// One row per combination of size, term, programme and lender group.
+table 'Loan Type'
+	lineageTag: 600cb398-0a6f-4629-b8b2-bd3ac1d0e001
+
+	column 'Loan Type Key'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: f24127ee-ddb6-4dd4-b8ca-d820dd457594
+		summarizeBy: none
+		sourceColumn: Loan Type Key
+
+	column 'Loan Size'
+		dataType: string
+		lineageTag: b7fdaea0-a903-4cf5-b0dc-2d0cc90bb28f
+		summarizeBy: none
+		sourceColumn: Loan Size
+
+	column 'Loan Term'
+		dataType: string
+		lineageTag: e90e930f-2be1-452a-b8e5-23b143f7909d
+		summarizeBy: none
+		sourceColumn: Loan Term
+
+	column Programme
+		dataType: string
+		lineageTag: 15c6eeff-a26f-41ff-9640-15eb1ffd35d2
+		summarizeBy: none
+		sourceColumn: Programme
+
+	column 'Lender Group'
+		dataType: string
+		lineageTag: ad71b219-5598-400b-89d7-8ad31bd65fdd
+		summarizeBy: none
+		sourceColumn: Lender Group
+
+	column Size
+		dataType: string
+		lineageTag: 9852cf57-8ac9-4bd8-990b-243211b237a7
+		summarizeBy: none
+		sourceColumn: Size
+		sortByColumn: 'Loan Size'
+
+	column Term
+		dataType: string
+		lineageTag: 4d834d64-071a-4b31-a322-49134d2b5182
+		summarizeBy: none
+		sourceColumn: Term
+		sortByColumn: 'Loan Term'
+
+	column 'Loans a Year'
+		dataType: string
+		lineageTag: e46e389d-c6ec-4f7e-a4df-f86630c458c2
+		summarizeBy: none
+		sourceColumn: Loans a Year
+		sortByColumn: 'Lender Group'
+
+	column 'Programme Short'
+		dataType: string
+		lineageTag: 85288fd3-3b1b-4ef1-934f-a248d042a894
+		summarizeBy: none
+		sourceColumn: Programme Short
+
+	partition 'Loan Type' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Loan Type.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Loan Type Key", Int64.Type}, {"Loan Size", type text}, {"Loan Term", type text}, {"Programme", type text}, {"Lender Group", type text}}),
+				    Added1 = Table.AddColumn(Typed, "Size", each Record.FieldOrDefault([#"1. Up to 50K" = "Up to 50K", #"2. 50K to 350K" = "50-350K", #"3. 350K to 1M" = "350K-1M", #"4. Over 1M" = "Over 1M"], [Loan Size], [Loan Size]), type text),
+				    Added2 = Table.AddColumn(Added1, "Term", each if Text.Middle([Loan Term], 1, 2) = ". " then Text.Middle([Loan Term], 3) else [Loan Term], type text),
+				    Added3 = Table.AddColumn(Added2, "Loans a Year", each Record.FieldOrDefault([#"1. Under 10 loans a year" = "Under 10", #"2. 10 to 99" = "10-99", #"3. 100 to 999" = "100-999", #"4. 1,000 and more" = "1,000+"], [Lender Group], [Lender Group]), type text),
+				    Added4 = Table.AddColumn(Added3, "Programme Short", each Record.FieldOrDefault([#"Other programmes" = "Other", #"Preferred lenders" = "Preferred", #"Standard 7(a)" = "Standard"], [Programme], [Programme]), type text)
+				in
+				    Added4
+

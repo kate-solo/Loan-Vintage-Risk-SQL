@@ -1,0 +1,81 @@
+context,measure,expected_sql,actual_dax,abs_difference,tolerance,result
+Age Months = 36 | total,Loans,808187,808187,0,0,match
+Age Months = 36 | total,Approved Amount,359161125061.0,359161125061,0.0,0.5,match
+Age Months = 36 | total,Charged Off Amount to Date,6466273054.46,6466273054.460005,4.76837158203125e-06,0.01,match
+Age Months = 36 | total,Loss Rate to Date (not comparable),0.018003822249308767,0.018003822249308778,1.0408340855860843e-17,1e-06,match
+Age Months = 36 | total,Loss Rate at Age,0.0038165004061067338,0.0038165004061067333,4.336808689942018e-19,1e-06,match
+Age Months = 36 | total,Comparable Years,14,14,0,0,match
+Age Months = 36 | total,Gap Worst to Best Year,0.005466070180998071,0.005466070180998081,1.0408340855860843e-17,1e-06,match
+Age Months = 36 | total,Usual Loss Rate at Age,0.0038265380385560225,0.0038265380385560216,8.673617379884035e-19,1e-06,match
+Age Months = 36 | Vintage = FY2023,Loans,50251,50251,0,0,match
+Age Months = 36 | Vintage = FY2023,Approved Amount,24489063200.0,24489063200,0.0,0.5,match
+Age Months = 36 | Vintage = FY2023,Charged Off Amount to Date,238106035.18,238106035.1800001,8.940696716308594e-08,0.01,match
+Age Months = 36 | Vintage = FY2023,Loss Rate to Date (not comparable),0.009722954007485268,0.009722954007485272,3.469446951953614e-18,1e-06,match
+Age Months = 36 | Vintage = FY2023,Loss Rate at Age,0.0067969033429584194,0.006796903342958417,2.6020852139652106e-18,1e-06,match
+Age Months = 36 | Vintage = FY2023,Comparable Years,1,1,0,0,match
+Age Months = 36 | Vintage = FY2023,Gap Worst to Best Year,0.0,0,0.0,1e-06,match
+Age Months = 36 | Vintage = FY2023,Usual Loss Rate at Age,0.0038265380385560225,0.0038265380385560216,8.673617379884035e-19,1e-06,match
+Age Months = 36 | Loan Size = 1. Up to 50K,Loans,237698,237698,0,0,match
+Age Months = 36 | Loan Size = 1. Up to 50K,Approved Amount,6899368200.0,6899368200,0.0,0.5,match
+Age Months = 36 | Loan Size = 1. Up to 50K,Charged Off Amount to Date,386019224.05,386019224.0500001,5.960464477539063e-08,0.01,match
+Age Months = 36 | Loan Size = 1. Up to 50K,Loss Rate to Date (not comparable),0.0559499381479597,0.055949938147959705,6.938893903907228e-18,1e-06,match
+Age Months = 36 | Loan Size = 1. Up to 50K,Loss Rate at Age,0.02370197912454042,0.023701979124540428,6.938893903907228e-18,1e-06,match
+Age Months = 36 | Loan Size = 1. Up to 50K,Comparable Years,14,14,0,0,match
+Age Months = 36 | Loan Size = 1. Up to 50K,Gap Worst to Best Year,0.03726137350056377,0.03726137350056376,1.3877787807814457e-17,1e-06,match
+Age Months = 36 | Loan Size = 1. Up to 50K,Usual Loss Rate at Age,0.022168281347167154,0.022168281347167147,6.938893903907228e-18,1e-06,match
+Age Months = 36 | Sector = Transport and warehousing,Loans,44277,44277,0,0,match
+Age Months = 36 | Sector = Transport and warehousing,Approved Amount,11073756200.0,11073756200,0.0,0.5,match
+Age Months = 36 | Sector = Transport and warehousing,Charged Off Amount to Date,297033982.54,297033982.5400002,1.7881393432617188e-07,0.01,match
+Age Months = 36 | Sector = Transport and warehousing,Loss Rate to Date (not comparable),0.026823236594282256,0.026823236594282273,1.734723475976807e-17,1e-06,match
+Age Months = 36 | Sector = Transport and warehousing,Loss Rate at Age,0.008617246170594199,0.008617246170594199,0.0,1e-06,match
+Age Months = 36 | Sector = Transport and warehousing,Comparable Years,14,14,0,0,match
+Age Months = 36 | Sector = Transport and warehousing,Gap Worst to Best Year,0.017357669491192308,0.017357669491192308,0.0,1e-06,match
+Age Months = 36 | Sector = Transport and warehousing,Usual Loss Rate at Age,0.007595988584913743,0.007595988584913743,0.0,1e-06,match
+Age Months = 36 | Vintage = FY2010 and Programme = SBA Express,Loans,16871,16871,0,0,match
+Age Months = 36 | Vintage = FY2010 and Programme = SBA Express,Approved Amount,1273931500.0,1273931500,0.0,0.5,match
+Age Months = 36 | Vintage = FY2010 and Programme = SBA Express,Charged Off Amount to Date,56373260.91,56373260.91,0.0,0.01,match
+Age Months = 36 | Vintage = FY2010 and Programme = SBA Express,Loss Rate to Date (not comparable),0.0442514066965139,0.0442514066965139,0.0,1e-06,match
+Age Months = 36 | Vintage = FY2010 and Programme = SBA Express,Loss Rate at Age,0.009811915844768733,0.009811915844768735,1.734723475976807e-18,1e-06,match
+Age Months = 36 | Vintage = FY2010 and Programme = SBA Express,Comparable Years,1,1,0,0,match
+Age Months = 36 | Vintage = FY2010 and Programme = SBA Express,Gap Worst to Best Year,0.0,0,0.0,1e-06,match
+Age Months = 36 | Vintage = FY2010 and Programme = SBA Express,Usual Loss Rate at Age,0.01004877765869033,0.01004877765869033,0.0,1e-06,match
+Age Months = 60 | total,Loans,808187,808187,0,0,match
+Age Months = 60 | total,Approved Amount,359161125061.0,359161125061,0.0,0.5,match
+Age Months = 60 | total,Charged Off Amount to Date,6466273054.46,6466273054.460005,4.76837158203125e-06,0.01,match
+Age Months = 60 | total,Loss Rate to Date (not comparable),0.018003822249308767,0.018003822249308778,1.0408340855860843e-17,1e-06,match
+Age Months = 60 | total,Loss Rate at Age,0.010961418667122481,0.010961418667122483,1.734723475976807e-18,1e-06,match
+Age Months = 60 | total,Comparable Years,12,12,0,0,match
+Age Months = 60 | total,Gap Worst to Best Year,0.008405471146756903,0.0084054711467569,3.469446951953614e-18,1e-06,match
+Age Months = 60 | total,Usual Loss Rate at Age,0.012077561303078405,0.012077561303078401,3.469446951953614e-18,1e-06,match
+Age Months = 60 | Vintage = FY2023,Loans,50251,50251,0,0,match
+Age Months = 60 | Vintage = FY2023,Approved Amount,24489063200.0,24489063200,0.0,0.5,match
+Age Months = 60 | Vintage = FY2023,Charged Off Amount to Date,238106035.18,238106035.1800001,8.940696716308594e-08,0.01,match
+Age Months = 60 | Vintage = FY2023,Loss Rate to Date (not comparable),0.009722954007485268,0.009722954007485272,3.469446951953614e-18,1e-06,match
+Age Months = 60 | Vintage = FY2023,Loss Rate at Age,BLANK,BLANK,,1e-06,match
+Age Months = 60 | Vintage = FY2023,Comparable Years,0,0,0,0,match
+Age Months = 60 | Vintage = FY2023,Gap Worst to Best Year,BLANK,BLANK,,1e-06,match
+Age Months = 60 | Vintage = FY2023,Usual Loss Rate at Age,0.012077561303078405,0.012077561303078401,3.469446951953614e-18,1e-06,match
+Age Months = 60 | Loan Size = 1. Up to 50K,Loans,237698,237698,0,0,match
+Age Months = 60 | Loan Size = 1. Up to 50K,Approved Amount,6899368200.0,6899368200,0.0,0.5,match
+Age Months = 60 | Loan Size = 1. Up to 50K,Charged Off Amount to Date,386019224.05,386019224.0500001,5.960464477539063e-08,0.01,match
+Age Months = 60 | Loan Size = 1. Up to 50K,Loss Rate to Date (not comparable),0.0559499381479597,0.055949938147959705,6.938893903907228e-18,1e-06,match
+Age Months = 60 | Loan Size = 1. Up to 50K,Loss Rate at Age,0.043348954097082726,0.04334895409708273,6.938893903907228e-18,1e-06,match
+Age Months = 60 | Loan Size = 1. Up to 50K,Comparable Years,12,12,0,0,match
+Age Months = 60 | Loan Size = 1. Up to 50K,Gap Worst to Best Year,0.02355158621644658,0.02355158621644659,1.0408340855860843e-17,1e-06,match
+Age Months = 60 | Loan Size = 1. Up to 50K,Usual Loss Rate at Age,0.04360476435415817,0.043604764354158165,6.938893903907228e-18,1e-06,match
+Age Months = 60 | Sector = Transport and warehousing,Loans,44277,44277,0,0,match
+Age Months = 60 | Sector = Transport and warehousing,Approved Amount,11073756200.0,11073756200,0.0,0.5,match
+Age Months = 60 | Sector = Transport and warehousing,Charged Off Amount to Date,297033982.54,297033982.5400002,1.7881393432617188e-07,0.01,match
+Age Months = 60 | Sector = Transport and warehousing,Loss Rate to Date (not comparable),0.026823236594282256,0.026823236594282273,1.734723475976807e-17,1e-06,match
+Age Months = 60 | Sector = Transport and warehousing,Loss Rate at Age,0.018465527450111804,0.018465527450111797,6.938893903907228e-18,1e-06,match
+Age Months = 60 | Sector = Transport and warehousing,Comparable Years,12,12,0,0,match
+Age Months = 60 | Sector = Transport and warehousing,Gap Worst to Best Year,0.01743767307594158,0.017437673075941587,6.938893903907228e-18,1e-06,match
+Age Months = 60 | Sector = Transport and warehousing,Usual Loss Rate at Age,0.018155143855718196,0.018155143855718196,0.0,1e-06,match
+Age Months = 60 | Vintage = FY2010 and Programme = SBA Express,Loans,16871,16871,0,0,match
+Age Months = 60 | Vintage = FY2010 and Programme = SBA Express,Approved Amount,1273931500.0,1273931500,0.0,0.5,match
+Age Months = 60 | Vintage = FY2010 and Programme = SBA Express,Charged Off Amount to Date,56373260.91,56373260.91,0.0,0.01,match
+Age Months = 60 | Vintage = FY2010 and Programme = SBA Express,Loss Rate to Date (not comparable),0.0442514066965139,0.0442514066965139,0.0,1e-06,match
+Age Months = 60 | Vintage = FY2010 and Programme = SBA Express,Loss Rate at Age,0.024185949903899856,0.024185949903899846,1.0408340855860843e-17,1e-06,match
+Age Months = 60 | Vintage = FY2010 and Programme = SBA Express,Comparable Years,1,1,0,0,match
+Age Months = 60 | Vintage = FY2010 and Programme = SBA Express,Gap Worst to Best Year,0.0,0,0.0,1e-06,match
+Age Months = 60 | Vintage = FY2010 and Programme = SBA Express,Usual Loss Rate at Age,0.0246309796799363,0.024630979679936292,6.938893903907228e-18,1e-06,match

@@ -1,0 +1,75 @@
+/// One row per loan that was paid out.
+table Loans
+	lineageTag: e01257dd-aadf-4628-b0b9-5982b26952f9
+
+	column 'Loan Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b0f3eddd-392a-4bbc-ba7d-b10514bb5005
+		summarizeBy: none
+		sourceColumn: Loan Key
+
+	column 'Fiscal Year'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0e5fe65b-d47e-4010-acef-e7ea1b89e1a9
+		summarizeBy: none
+		sourceColumn: Fiscal Year
+
+	column 'Approval Date'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 0d69361f-62fa-4cd6-a841-7a164714bf29
+		summarizeBy: none
+		sourceColumn: Approval Date
+
+	column 'Sector Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: be5dc1e4-395a-4435-9d1e-46bfdc9bba0a
+		summarizeBy: none
+		sourceColumn: Sector Key
+
+	column 'Loan Type Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6fbe6bf6-9b8a-43cb-953b-19ea9ba4bfd4
+		summarizeBy: none
+		sourceColumn: Loan Type Key
+
+	column 'Approved Amount'
+		dataType: double
+		isHidden
+		lineageTag: bd327d7f-d1ac-4ab4-9662-31882025e786
+		summarizeBy: none
+		sourceColumn: Approved Amount
+
+	column 'Charged Off Amount'
+		dataType: double
+		isHidden
+		lineageTag: 7e7aef5c-0b9a-4e86-9d01-aa8cc20f56fe
+		summarizeBy: none
+		sourceColumn: Charged Off Amount
+
+	column 'Age At Charge Off'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 35541eaa-810e-4e71-953b-69df49f1a195
+		summarizeBy: none
+		sourceColumn: Age At Charge Off
+
+	partition Loans = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Loans.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Loan Key", Int64.Type}, {"Fiscal Year", Int64.Type}, {"Approval Date", type date}, {"Sector Key", Int64.Type}, {"Loan Type Key", Int64.Type}, {"Approved Amount", type number}, {"Charged Off Amount", type number}, {"Age At Charge Off", Int64.Type}})
+				in
+				    Typed
+

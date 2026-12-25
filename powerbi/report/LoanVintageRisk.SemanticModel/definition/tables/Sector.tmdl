@@ -1,0 +1,35 @@
+/// One row per industry.
+table Sector
+	lineageTag: 8ec8b9fc-80c3-4864-9aa3-19de9687c7a8
+
+	column 'Sector Key'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 372ea81e-c35c-4bc1-8da0-2103507ada38
+		summarizeBy: none
+		sourceColumn: Sector Key
+
+	column Sector
+		dataType: string
+		lineageTag: cd2a272c-4f4e-41e2-8308-f661337f133e
+		summarizeBy: none
+		sourceColumn: Sector
+
+	column 'Sector Short'
+		dataType: string
+		lineageTag: af7ffb73-f17a-419b-913c-bc3b4eb02bc6
+		summarizeBy: none
+		sourceColumn: Sector Short
+
+	partition Sector = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Sector.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Sector Key", Int64.Type}, {"Sector", type text}}),
+				    Added1 = Table.AddColumn(Typed, "Sector Short", each Record.FieldOrDefault([#"Administrative and support services" = "Support services", #"Agriculture and fishing" = "Agriculture", #"Arts and recreation" = "Arts", #"Finance and insurance" = "Finance", #"Hotels and restaurants" = "Hotels, food", #"Information and media" = "Media", #"Mining and energy extraction" = "Mining", #"Professional services" = "Professional", #"Public administration" = "Public admin", #"Real estate and rental" = "Real estate", #"Retail trade" = "Retail", #"Transport and warehousing" = "Transport", #"Wholesale trade" = "Wholesale", #"Company management" = "Management"], [Sector], [Sector]), type text)
+				in
+				    Added1
+

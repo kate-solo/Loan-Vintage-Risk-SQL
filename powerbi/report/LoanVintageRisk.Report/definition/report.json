@@ -1,0 +1,168 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.5.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU10",
+      "reportVersionAtImport": {
+        "visual": "2.11.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Board-c8c698f402.json",
+      "reportVersionAtImport": {
+        "visual": "2.11.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          },
+          "visible": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU10",
+          "path": "BaseThemes/Fluent2-CY26SU10.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Board-c8c698f402.json",
+          "path": "Board-c8c698f402.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "bg.svg",
+          "path": "bg.svg",
+          "type": "Image"
+        },
+        {
+          "name": "tab.svg",
+          "path": "tab.svg",
+          "type": "Image"
+        },
+        {
+          "name": "glint.svg",
+          "path": "glint.svg",
+          "type": "Image"
+        },
+        {
+          "name": "kpi_red.svg",
+          "path": "kpi_red.svg",
+          "type": "Image"
+        },
+        {
+          "name": "kpis_red.svg",
+          "path": "kpis_red.svg",
+          "type": "Image"
+        },
+        {
+          "name": "note_red.svg",
+          "path": "note_red.svg",
+          "type": "Image"
+        },
+        {
+          "name": "kpi_blue.svg",
+          "path": "kpi_blue.svg",
+          "type": "Image"
+        },
+        {
+          "name": "kpis_blue.svg",
+          "path": "kpis_blue.svg",
+          "type": "Image"
+        },
+        {
+          "name": "note_blue.svg",
+          "path": "note_blue.svg",
+          "type": "Image"
+        },
+        {
+          "name": "kpi_steel.svg",
+          "path": "kpi_steel.svg",
+          "type": "Image"
+        },
+        {
+          "name": "kpis_steel.svg",
+          "path": "kpis_steel.svg",
+          "type": "Image"
+        },
+        {
+          "name": "note_steel.svg",
+          "path": "note_steel.svg",
+          "type": "Image"
+        },
+        {
+          "name": "kpi_amber.svg",
+          "path": "kpi_amber.svg",
+          "type": "Image"
+        },
+        {
+          "name": "kpis_amber.svg",
+          "path": "kpis_amber.svg",
+          "type": "Image"
+        },
+        {
+          "name": "note_amber.svg",
+          "path": "note_amber.svg",
+          "type": "Image"
+        },
+        {
+          "name": "kpi_navy.svg",
+          "path": "kpi_navy.svg",
+          "type": "Image"
+        },
+        {
+          "name": "kpis_navy.svg",
+          "path": "kpis_navy.svg",
+          "type": "Image"
+        },
+        {
+          "name": "note_navy.svg",
+          "path": "note_navy.svg",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  },
+  "linguisticSchemaSyncVersion": 2
+}

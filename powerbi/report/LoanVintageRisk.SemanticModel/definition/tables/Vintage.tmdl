@@ -1,0 +1,42 @@
+/// One row per fiscal year of approval (October to September).
+table Vintage
+	lineageTag: f0d23fd0-8fe5-4409-96a8-9c12627ec183
+
+	column 'Fiscal Year'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 2254b728-1caf-4491-b00e-f8769e23a5f6
+		summarizeBy: none
+		sourceColumn: Fiscal Year
+
+	column Vintage
+		dataType: string
+		lineageTag: 91583b98-1494-4cd4-990d-843c453805f8
+		summarizeBy: none
+		sourceColumn: Vintage
+		sortByColumn: 'Fiscal Year'
+
+	column 'Months Observed'
+		dataType: int64
+		formatString: 0
+		lineageTag: 066dc3a5-7923-4af6-8495-4fd5085c5b65
+		summarizeBy: none
+		sourceColumn: Months Observed
+
+	column 'Has Covid Relief'
+		dataType: boolean
+		lineageTag: 3ac94222-0630-4875-9eb3-1b0ac021d84d
+		summarizeBy: none
+		sourceColumn: Has Covid Relief
+
+	partition Vintage = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Vintage.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Fiscal Year", Int64.Type}, {"Vintage", type text}, {"Months Observed", Int64.Type}, {"Has Covid Relief", type logical}})
+				in
+				    Typed
+
