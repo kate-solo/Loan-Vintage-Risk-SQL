@@ -29,12 +29,14 @@ alarms = rows("from early_alarm_history order by fiscal_year")
 signal = rows("from early_signal_by_segment order by early_months")
 segments = rows("from segment_loss order by dimension, segment")
 mix = rows("from same_mix_comparison")[0]
+lenders = rows("from loss_by_lender_activity order by lender_group, loan_size")
+benchmark = rows("from benchmark_check")[0]
 curve = rows("select * from vintage_curve where is_fully_observed order by fiscal_year, age_months")
 totals = rows("""select count(*) as loans_approved, sum(gross_approval)::double as dollars_approved, count(*) filter (is_paid_out) as loans_paid_out,
                  count(*) filter (is_charged_off and charge_off_date is null) as charge_offs_without_date from stg_loans""")[0]
 save("loss_by_year.json", {"same_age": same, "wrong": wrong})
 save("early_warning.json", {"visible_from": visible, "alarm_history": alarms, "signal_by_segment": signal})
-save("segments.json", {"by_segment": segments, "same_mix": mix})
+save("segments.json", {"by_segment": segments, "same_mix": mix, "by_lender_activity": lenders, "benchmark": benchmark})
 save("totals.json", totals)
 
 at36 = sorted((r for r in same if r["age_months"] == 36), key=lambda r: r["worst_rank"])
@@ -49,7 +51,15 @@ now = {r["fiscal_year"]: r for r in alarms}
 p = lambda x, d=2: f"{100 * x:.{d}f}%"
 n = lambda x: f"{x:,.0f}"
 assert at36[0]["fiscal_year"] == 2023 and at36[-1]["fiscal_year"] == 2020 and at60[0]["fiscal_year"] == 2010
+busy = {r["loan_size"]: r for r in lenders if r["lender_group"].startswith("4.")}
+small = {r["loan_size"]: r for r in lenders if r["lender_group"].startswith("1.")}
+busy_sizes = [r["times_usual_same_size"] for size, r in busy.items() if size != "All sizes"]
 values = {
+    "busy": p(busy["All sizes"]["loss_rate_2023"]), "busy_usual": p(busy["All sizes"]["loss_rate_2010_2019"]),
+    "busy_times": f"{busy['All sizes']['times_usual_same_size']:.1f}", "busy_low": f"{min(busy_sizes):.1f}", "busy_high": f"{max(busy_sizes):.1f}",
+    "small": p(small["All sizes"]["loss_rate_2023"]), "small_usual": p(small["All sizes"]["loss_rate_2010_2019"]),
+    "small_times": f"{small['All sizes']['times_usual_same_size']:.1f}", "small_losses": str(int(small["All sizes"]["losses_2023"])),
+    "bench_all": f"{benchmark['times_usual_2010_2019']:.2f}", "bench_early": f"{benchmark['times_usual_2010_2016']:.2f}",
     "gap": f"{100 * (at36[0]['loss_rate'] - at36[-1]['loss_rate']):.2f}", "times": f"{at36[0]['loss_rate'] / at36[-1]['loss_rate']:.0f}",
     "worst_year": str(at36[0]["fiscal_year"]), "worst": p(at36[0]["loss_rate"]), "best_year": str(at36[-1]["fiscal_year"]), "best": p(at36[-1]["loss_rate"]),
     "fair_best_year": str(no_relief[-1]["fiscal_year"]), "fair_best": p(no_relief[-1]["loss_rate"]),

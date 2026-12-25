@@ -4,14 +4,14 @@
 
 ## Answer: at the same loan age, {{worst_year}} is the worst year, {{gap}} points above the best
 
-36 months after approval, {{worst}} of the dollars lent in fiscal year {{worst_year}} were written off, against {{best}} for {{best_year}}. A simple "losses divided by lending" report hides this and makes {{worst_year}} look like one of the safest years. {{best_year}} had help: the government paid [several months of instalments](https://www.sba.gov/funding-programs/loans/covid-19-relief-options/sba-debt-relief) during COVID. Without 2020 and 2021 the best year is {{fair_best_year}} ({{fair_best}}), and {{worst_year}} is still {{fair_times}} times worse.
+36 months after approval, {{worst}} of the dollars lent in fiscal year {{worst_year}} were written off, against {{best}} for {{best_year}}. A simple "losses divided by lending" report hides this and makes {{worst_year}} look like one of the safest years. {{best_year}} had help: the government paid [several months of instalments](https://www.law.cornell.edu/uscode/text/15/9011) during COVID. Without 2020 and 2021 the best year is {{fair_best_year}} ({{fair_best}}), and {{worst_year}} is still {{fair_times}} times worse.
 
 ![Share of lent dollars written off by loan age](docs/curves.png)
 
 ## What I would recommend
 
 1. **Report losses by loan age, never by calendar total.** The total rewards whoever lent most recently.
-2. **Review the 2023 loans now.** They are {{size_low}} to {{size_high}} times worse than 2010-2019 in every loan size, so a different mix of loans is not the reason.
+2. **Review the 2023 loans now.** They are {{size_low}} to {{size_high}} times worse than 2010-2019 in every loan size, so a different mix of loans is not the reason. **Start with the busiest lenders.** Those approving 1,000 or more of these loans a year lost {{busy}} against their usual {{busy_usual}}, and {{busy_low}} to {{busy_high}} times their usual rate inside every loan size. Lenders with fewer than 10 loans a year did better than usual ({{small}} against {{small_usual}}), although that rests on only {{small_losses}} losses.
 3. **Use early losses to pick segments, not to judge a year.** Losses in the first 18 months rank sectors and loan sizes well, but as an alarm for a whole year they were wrong each time we can check.
 
 ## The trap, side by side
@@ -68,6 +68,7 @@ Power BI report: in progress. Model, measures and expected values are in [`power
 ## Limits
 
 - A loan counts as lost on the day it was charged off, which can be long after the first missed payment. The file has no payment history.
+- The COVID relief [also paid for older loans](https://www.law.cornell.edu/uscode/text/15/9011) still being repaid, so 2017-2019 and the 2010-2019 benchmark look slightly too good. Against 2010-2016 only, 2023 is {{bench_early}} times usual instead of {{bench_all}}.
 - Charge-offs may be reported late, so the youngest years can still get worse.
 - Recoveries after a charge-off are not in the file, and the share guaranteed by the government is not taken out. This is the total loss, not the bank's own loss.
 - The file has no bank size. Lenders are grouped by how many of these loans they approved in the year.

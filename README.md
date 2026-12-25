@@ -4,14 +4,14 @@
 
 ## Answer: at the same loan age, 2023 is the worst year, 0.55 points above the best
 
-36 months after approval, 0.68% of the dollars lent in fiscal year 2023 were written off, against 0.13% for 2020. A simple "losses divided by lending" report hides this and makes 2023 look like one of the safest years. 2020 had help: the government paid [several months of instalments](https://www.sba.gov/funding-programs/loans/covid-19-relief-options/sba-debt-relief) during COVID. Without 2020 and 2021 the best year is 2011 (0.27%), and 2023 is still 2.5 times worse.
+36 months after approval, 0.68% of the dollars lent in fiscal year 2023 were written off, against 0.13% for 2020. A simple "losses divided by lending" report hides this and makes 2023 look like one of the safest years. 2020 had help: the government paid [several months of instalments](https://www.law.cornell.edu/uscode/text/15/9011) during COVID. Without 2020 and 2021 the best year is 2011 (0.27%), and 2023 is still 2.5 times worse.
 
 ![Share of lent dollars written off by loan age](docs/curves.png)
 
 ## What I would recommend
 
 1. **Report losses by loan age, never by calendar total.** The total rewards whoever lent most recently.
-2. **Review the 2023 loans now.** They are 1.9 to 2.3 times worse than 2010-2019 in every loan size, so a different mix of loans is not the reason.
+2. **Review the 2023 loans now.** They are 1.9 to 2.3 times worse than 2010-2019 in every loan size, so a different mix of loans is not the reason. **Start with the busiest lenders.** Those approving 1,000 or more of these loans a year lost 1.23% against their usual 0.56%, and 2.0 to 2.6 times their usual rate inside every loan size. Lenders with fewer than 10 loans a year did better than usual (0.18% against 0.36%), although that rests on only 19 losses.
 3. **Use early losses to pick segments, not to judge a year.** Losses in the first 18 months rank sectors and loan sizes well, but as an alarm for a whole year they were wrong each time we can check.
 
 ## The trap, side by side
@@ -68,6 +68,7 @@ Power BI report: in progress. Model, measures and expected values are in [`power
 ## Limits
 
 - A loan counts as lost on the day it was charged off, which can be long after the first missed payment. The file has no payment history.
+- The COVID relief [also paid for older loans](https://www.law.cornell.edu/uscode/text/15/9011) still being repaid, so 2017-2019 and the 2010-2019 benchmark look slightly too good. Against 2010-2016 only, 2023 is 1.85 times usual instead of 1.78.
 - Charge-offs may be reported late, so the youngest years can still get worse.
 - Recoveries after a charge-off are not in the file, and the share guaranteed by the government is not taken out. This is the total loss, not the bank's own loss.
 - The file has no bank size. Lenders are grouped by how many of these loans they approved in the year.

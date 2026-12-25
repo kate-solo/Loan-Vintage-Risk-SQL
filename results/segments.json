@@ -254,5 +254,191 @@
     "loss_rate_2023": 0.0067969033429584194,
     "loss_rate_2023_same_mix": 0.007937410954757553,
     "share_of_mix_covered": 1.0
+  },
+  "by_lender_activity": [
+    {
+      "lender_group": "1. Under 10 loans a year",
+      "loan_size": "1. Up to 50K",
+      "loans_2023": 344,
+      "losses_2023": 6,
+      "loss_rate_2023": 0.01519591592084736,
+      "loss_rate_2010_2019": 0.011037518610885179,
+      "times_usual_same_size": 1.3767511029028916
+    },
+    {
+      "lender_group": "1. Under 10 loans a year",
+      "loan_size": "2. 50K to 350K",
+      "loans_2023": 1447,
+      "losses_2023": 12,
+      "loss_rate_2023": 0.006678689128309094,
+      "loss_rate_2010_2019": 0.00825214924499784,
+      "times_usual_same_size": 0.8093272346422333
+    },
+    {
+      "lender_group": "1. Under 10 loans a year",
+      "loan_size": "3. 350K to 1M",
+      "loans_2023": 649,
+      "losses_2023": 1,
+      "loss_rate_2023": 0.0010522949987353588,
+      "loss_rate_2010_2019": 0.004424418780907941,
+      "times_usual_same_size": 0.23783801914867922
+    },
+    {
+      "lender_group": "1. Under 10 loans a year",
+      "loan_size": "4. Over 1M",
+      "loans_2023": 293,
+      "losses_2023": 0,
+      "loss_rate_2023": 0.0,
+      "loss_rate_2010_2019": 0.0008487366914465244,
+      "times_usual_same_size": 0.0
+    },
+    {
+      "lender_group": "1. Under 10 loans a year",
+      "loan_size": "All sizes",
+      "loans_2023": 2733,
+      "losses_2023": 19,
+      "loss_rate_2023": 0.001766720676285016,
+      "loss_rate_2010_2019": 0.0036138907005676397,
+      "times_usual_same_size": 0.5160565536729306
+    },
+    {
+      "lender_group": "2. 10 to 99",
+      "loan_size": "1. Up to 50K",
+      "loans_2023": 1200,
+      "losses_2023": 26,
+      "loss_rate_2023": 0.019687474108743278,
+      "loss_rate_2010_2019": 0.012168597686226865,
+      "times_usual_same_size": 1.6178917749106554
+    },
+    {
+      "lender_group": "2. 10 to 99",
+      "loan_size": "2. 50K to 350K",
+      "loans_2023": 4333,
+      "losses_2023": 48,
+      "loss_rate_2023": 0.00929917875859341,
+      "loss_rate_2010_2019": 0.008519095598015131,
+      "times_usual_same_size": 1.0915687764743514
+    },
+    {
+      "lender_group": "2. 10 to 99",
+      "loan_size": "3. 350K to 1M",
+      "loans_2023": 3039,
+      "losses_2023": 17,
+      "loss_rate_2023": 0.005181253722384873,
+      "loss_rate_2010_2019": 0.0021625084600283883,
+      "times_usual_same_size": 2.3959461052544766
+    },
+    {
+      "lender_group": "2. 10 to 99",
+      "loan_size": "4. Over 1M",
+      "loans_2023": 2139,
+      "losses_2023": 5,
+      "loss_rate_2023": 0.0016015196328651672,
+      "loss_rate_2010_2019": 0.0009737189884498399,
+      "times_usual_same_size": 1.6447452004759462
+    },
+    {
+      "lender_group": "2. 10 to 99",
+      "loan_size": "All sizes",
+      "loans_2023": 10711,
+      "losses_2023": 96,
+      "loss_rate_2023": 0.0034112990324540906,
+      "loss_rate_2010_2019": 0.0028330765455274417,
+      "times_usual_same_size": 1.5875354983024887
+    },
+    {
+      "lender_group": "3. 100 to 999",
+      "loan_size": "1. Up to 50K",
+      "loans_2023": 2542,
+      "losses_2023": 129,
+      "loss_rate_2023": 0.0463582388162188,
+      "loss_rate_2010_2019": 0.01725772836601558,
+      "times_usual_same_size": 2.686230645946937
+    },
+    {
+      "lender_group": "3. 100 to 999",
+      "loan_size": "2. 50K to 350K",
+      "loans_2023": 5322,
+      "losses_2023": 179,
+      "loss_rate_2023": 0.027242142154894556,
+      "loss_rate_2010_2019": 0.015655037437461963,
+      "times_usual_same_size": 1.740151836986672
+    },
+    {
+      "lender_group": "3. 100 to 999",
+      "loan_size": "3. 350K to 1M",
+      "loans_2023": 3209,
+      "losses_2023": 20,
+      "loss_rate_2023": 0.004780127770871419,
+      "loss_rate_2010_2019": 0.0020393618222902966,
+      "times_usual_same_size": 2.3439331454695553
+    },
+    {
+      "lender_group": "3. 100 to 999",
+      "loan_size": "4. Over 1M",
+      "loans_2023": 2495,
+      "losses_2023": 10,
+      "loss_rate_2023": 0.002728608419673654,
+      "loss_rate_2010_2019": 0.0009045589071412745,
+      "times_usual_same_size": 3.016507159602264
+    },
+    {
+      "lender_group": "3. 100 to 999",
+      "loan_size": "All sizes",
+      "loans_2023": 13568,
+      "losses_2023": 338,
+      "loss_rate_2023": 0.0063541297270573215,
+      "loss_rate_2010_2019": 0.0037354150821462687,
+      "times_usual_same_size": 2.138272282769508
+    },
+    {
+      "lender_group": "4. 1,000 and more",
+      "loan_size": "1. Up to 50K",
+      "loans_2023": 8967,
+      "losses_2023": 616,
+      "loss_rate_2023": 0.05649721897262322,
+      "loss_rate_2010_2019": 0.028687901057505818,
+      "times_usual_same_size": 1.9693744362605246
+    },
+    {
+      "lender_group": "4. 1,000 and more",
+      "loan_size": "2. 50K to 350K",
+      "loans_2023": 10465,
+      "losses_2023": 408,
+      "loss_rate_2023": 0.030938952433689666,
+      "loss_rate_2010_2019": 0.013489274415088641,
+      "times_usual_same_size": 2.2935964887097566
+    },
+    {
+      "lender_group": "4. 1,000 and more",
+      "loan_size": "3. 350K to 1M",
+      "loans_2023": 2387,
+      "losses_2023": 12,
+      "loss_rate_2023": 0.004459285363317944,
+      "loss_rate_2010_2019": 0.002124688093037907,
+      "times_usual_same_size": 2.098795290438136
+    },
+    {
+      "lender_group": "4. 1,000 and more",
+      "loan_size": "4. Over 1M",
+      "loans_2023": 1420,
+      "losses_2023": 2,
+      "loss_rate_2023": 0.0016708707816815867,
+      "loss_rate_2010_2019": 0.0006392754074694791,
+      "times_usual_same_size": 2.613694758407173
+    },
+    {
+      "lender_group": "4. 1,000 and more",
+      "loan_size": "All sizes",
+      "loans_2023": 23239,
+      "losses_2023": 1038,
+      "loss_rate_2023": 0.012259418939116955,
+      "loss_rate_2010_2019": 0.005592655282023787,
+      "times_usual_same_size": 2.2295035558704286
+    }
+  ],
+  "benchmark": {
+    "times_usual_2010_2019": 1.7762539597080003,
+    "times_usual_2010_2016": 1.8542227233340143
   }
 }
