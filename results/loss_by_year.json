@@ -1,0 +1,282 @@
+{
+  "same_age": [
+    {
+      "fiscal_year": 2023,
+      "age_months": 36,
+      "loss_rate": 0.0067969033429584194,
+      "worst_rank": 1,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2022,
+      "age_months": 36,
+      "loss_rate": 0.005349646532857704,
+      "worst_rank": 2,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2016,
+      "age_months": 36,
+      "loss_rate": 0.005101484893306915,
+      "worst_rank": 3,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2017,
+      "age_months": 36,
+      "loss_rate": 0.00477518596911674,
+      "worst_rank": 4,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2010,
+      "age_months": 36,
+      "loss_rate": 0.004341924877775408,
+      "worst_rank": 5,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2015,
+      "age_months": 36,
+      "loss_rate": 0.004019946896381117,
+      "worst_rank": 6,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2019,
+      "age_months": 36,
+      "loss_rate": 0.003971491386566771,
+      "worst_rank": 7,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2018,
+      "age_months": 36,
+      "loss_rate": 0.0038592594247633,
+      "worst_rank": 8,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2014,
+      "age_months": 36,
+      "loss_rate": 0.0035047047405467424,
+      "worst_rank": 9,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2013,
+      "age_months": 36,
+      "loss_rate": 0.003082703667437239,
+      "worst_rank": 10,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2012,
+      "age_months": 36,
+      "loss_rate": 0.002860603480920895,
+      "worst_rank": 11,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2011,
+      "age_months": 36,
+      "loss_rate": 0.0027480750487450913,
+      "worst_rank": 12,
+      "years_compared": 14,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2021,
+      "age_months": 36,
+      "loss_rate": 0.001423965304534087,
+      "worst_rank": 13,
+      "years_compared": 14,
+      "has_covid_relief": true
+    },
+    {
+      "fiscal_year": 2020,
+      "age_months": 36,
+      "loss_rate": 0.0013308331619603488,
+      "worst_rank": 14,
+      "years_compared": 14,
+      "has_covid_relief": true
+    },
+    {
+      "fiscal_year": 2010,
+      "age_months": 60,
+      "loss_rate": 0.015095071217988821,
+      "worst_rank": 1,
+      "years_compared": 12,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2019,
+      "age_months": 60,
+      "loss_rate": 0.012914229852332421,
+      "worst_rank": 2,
+      "years_compared": 12,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2017,
+      "age_months": 60,
+      "loss_rate": 0.012899086537988666,
+      "worst_rank": 3,
+      "years_compared": 12,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2018,
+      "age_months": 60,
+      "loss_rate": 0.012846029113593295,
+      "worst_rank": 4,
+      "years_compared": 12,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2011,
+      "age_months": 60,
+      "loss_rate": 0.012115945332378123,
+      "worst_rank": 5,
+      "years_compared": 12,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2015,
+      "age_months": 60,
+      "loss_rate": 0.011989495283177647,
+      "worst_rank": 6,
+      "years_compared": 12,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2016,
+      "age_months": 60,
+      "loss_rate": 0.011412021039923285,
+      "worst_rank": 7,
+      "years_compared": 12,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2012,
+      "age_months": 60,
+      "loss_rate": 0.011106879132126359,
+      "worst_rank": 8,
+      "years_compared": 12,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2014,
+      "age_months": 60,
+      "loss_rate": 0.011017509840865468,
+      "worst_rank": 9,
+      "years_compared": 12,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2013,
+      "age_months": 60,
+      "loss_rate": 0.00937934568040995,
+      "worst_rank": 10,
+      "years_compared": 12,
+      "has_covid_relief": false
+    },
+    {
+      "fiscal_year": 2020,
+      "age_months": 60,
+      "loss_rate": 0.007873670584668705,
+      "worst_rank": 11,
+      "years_compared": 12,
+      "has_covid_relief": true
+    },
+    {
+      "fiscal_year": 2021,
+      "age_months": 60,
+      "loss_rate": 0.006689600071231919,
+      "worst_rank": 12,
+      "years_compared": 12,
+      "has_covid_relief": true
+    }
+  ],
+  "wrong": [
+    {
+      "fiscal_year": 2010,
+      "loss_rate_so_far": 0.047391920064979616
+    },
+    {
+      "fiscal_year": 2011,
+      "loss_rate_so_far": 0.0329574353193811
+    },
+    {
+      "fiscal_year": 2012,
+      "loss_rate_so_far": 0.03023056267902549
+    },
+    {
+      "fiscal_year": 2013,
+      "loss_rate_so_far": 0.027506278179889716
+    },
+    {
+      "fiscal_year": 2014,
+      "loss_rate_so_far": 0.028367098930849363
+    },
+    {
+      "fiscal_year": 2015,
+      "loss_rate_so_far": 0.03030024454471962
+    },
+    {
+      "fiscal_year": 2016,
+      "loss_rate_so_far": 0.028896564010145
+    },
+    {
+      "fiscal_year": 2017,
+      "loss_rate_so_far": 0.03002235181208643
+    },
+    {
+      "fiscal_year": 2018,
+      "loss_rate_so_far": 0.027839782454938525
+    },
+    {
+      "fiscal_year": 2019,
+      "loss_rate_so_far": 0.023088882429265736
+    },
+    {
+      "fiscal_year": 2020,
+      "loss_rate_so_far": 0.011967136266582593
+    },
+    {
+      "fiscal_year": 2021,
+      "loss_rate_so_far": 0.008190224761383437
+    },
+    {
+      "fiscal_year": 2022,
+      "loss_rate_so_far": 0.011472856706166316
+    },
+    {
+      "fiscal_year": 2023,
+      "loss_rate_so_far": 0.009722954007485268
+    },
+    {
+      "fiscal_year": 2024,
+      "loss_rate_so_far": 0.0030033590694081443
+    },
+    {
+      "fiscal_year": 2025,
+      "loss_rate_so_far": 0.0005049342411270689
+    },
+    {
+      "fiscal_year": 2026,
+      "loss_rate_so_far": 3.870605370253494e-06
+    }
+  ]
+}

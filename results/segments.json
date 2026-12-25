@@ -1,0 +1,258 @@
+{
+  "by_segment": [
+    {
+      "dimension": "lender_group",
+      "segment": "1. Under 10 loans a year",
+      "loans_2023": 2733,
+      "loss_rate_2023": 0.001766720676285016,
+      "loss_rate_2010_2019": 0.0036138907005676397,
+      "times_usual": 0.4888694270713595
+    },
+    {
+      "dimension": "lender_group",
+      "segment": "2. 10 to 99",
+      "loans_2023": 10711,
+      "loss_rate_2023": 0.0034112990324540906,
+      "loss_rate_2010_2019": 0.0028330765455274417,
+      "times_usual": 1.2040970223128933
+    },
+    {
+      "dimension": "lender_group",
+      "segment": "3. 100 to 999",
+      "loans_2023": 13568,
+      "loss_rate_2023": 0.0063541297270573215,
+      "loss_rate_2010_2019": 0.0037354150821462687,
+      "times_usual": 1.701050509065892
+    },
+    {
+      "dimension": "lender_group",
+      "segment": "4. 1,000 and more",
+      "loans_2023": 23239,
+      "loss_rate_2023": 0.012259418939116952,
+      "loss_rate_2010_2019": 0.005592655282023787,
+      "times_usual": 2.1920569605857585
+    },
+    {
+      "dimension": "loan_size",
+      "segment": "1. Up to 50K",
+      "loans_2023": 13053,
+      "loss_rate_2023": 0.04935421298822598,
+      "loss_rate_2010_2019": 0.02228195324261514,
+      "times_usual": 2.2149859328236112
+    },
+    {
+      "dimension": "loan_size",
+      "segment": "2. 50K to 350K",
+      "loans_2023": 21567,
+      "loss_rate_2023": 0.02367615899917054,
+      "loss_rate_2010_2019": 0.012458439711603844,
+      "times_usual": 1.900411251107028
+    },
+    {
+      "dimension": "loan_size",
+      "segment": "3. 350K to 1M",
+      "loans_2023": 9284,
+      "loss_rate_2023": 0.0045822891097992875,
+      "loss_rate_2010_2019": 0.002254847776797427,
+      "times_usual": 2.032194437669552
+    },
+    {
+      "dimension": "loan_size",
+      "segment": "4. Over 1M",
+      "loans_2023": 6347,
+      "loss_rate_2023": 0.0019882802569988196,
+      "loss_rate_2010_2019": 0.0008697671983846952,
+      "times_usual": 2.285991309733676
+    },
+    {
+      "dimension": "loan_term",
+      "segment": "1. Up to 7 years",
+      "loans_2023": 7385,
+      "loss_rate_2023": 0.015896865286621688,
+      "loss_rate_2010_2019": 0.007936775436596176,
+      "times_usual": 2.0029375170830503
+    },
+    {
+      "dimension": "loan_term",
+      "segment": "2. 7 to 10 years",
+      "loans_2023": 33048,
+      "loss_rate_2023": 0.012302437705631157,
+      "loss_rate_2010_2019": 0.009223517884970237,
+      "times_usual": 1.3338118773183099
+    },
+    {
+      "dimension": "loan_term",
+      "segment": "3. Over 10 years",
+      "loans_2023": 9818,
+      "loss_rate_2023": 0.0008480851697945826,
+      "loss_rate_2010_2019": 0.00022305644625795893,
+      "times_usual": 3.802110111688027
+    },
+    {
+      "dimension": "programme",
+      "segment": "Other programmes",
+      "loans_2023": 1068,
+      "loss_rate_2023": 0.013270737635343744,
+      "loss_rate_2010_2019": 0.00978760727309219,
+      "times_usual": 1.3558714877973574
+    },
+    {
+      "dimension": "programme",
+      "segment": "Preferred lenders",
+      "loans_2023": 24776,
+      "loss_rate_2023": 0.004917199843303861,
+      "loss_rate_2010_2019": 0.002592987306973229,
+      "times_usual": 1.8963455124057915
+    },
+    {
+      "dimension": "programme",
+      "segment": "SBA Express",
+      "loans_2023": 21654,
+      "loss_rate_2023": 0.023845419922839426,
+      "loss_rate_2010_2019": 0.010033267240363656,
+      "times_usual": 2.376635581569055
+    },
+    {
+      "dimension": "programme",
+      "segment": "Standard 7(a)",
+      "loans_2023": 2753,
+      "loss_rate_2023": 0.004728057831864781,
+      "loss_rate_2010_2019": 0.002413232714773362,
+      "times_usual": 1.9592216709646317
+    },
+    {
+      "dimension": "sector",
+      "segment": "Administrative and support services",
+      "loans_2023": 2919,
+      "loss_rate_2023": 0.00857860373718608,
+      "loss_rate_2010_2019": 0.006423013396535996,
+      "times_usual": 1.3356042106050439
+    },
+    {
+      "dimension": "sector",
+      "segment": "Agriculture and fishing",
+      "loans_2023": 498,
+      "loss_rate_2023": 0.0011746173575860248,
+      "loss_rate_2010_2019": 0.0006012156684125447,
+      "times_usual": 1.953737101841499
+    },
+    {
+      "dimension": "sector",
+      "segment": "Arts and recreation",
+      "loans_2023": 1817,
+      "loss_rate_2023": 0.0039072854679750805,
+      "loss_rate_2010_2019": 0.004236409613068672,
+      "times_usual": 0.9223105943112077
+    },
+    {
+      "dimension": "sector",
+      "segment": "Construction",
+      "loans_2023": 6685,
+      "loss_rate_2023": 0.011613532560781844,
+      "loss_rate_2010_2019": 0.008269173217741765,
+      "times_usual": 1.4044369678778348
+    },
+    {
+      "dimension": "sector",
+      "segment": "Education",
+      "loans_2023": 718,
+      "loss_rate_2023": 0.008127033483988537,
+      "loss_rate_2010_2019": 0.004851330811135265,
+      "times_usual": 1.6752173373406218
+    },
+    {
+      "dimension": "sector",
+      "segment": "Finance and insurance",
+      "loans_2023": 801,
+      "loss_rate_2023": 0.004557101122979054,
+      "loss_rate_2010_2019": 0.002291854718964269,
+      "times_usual": 1.9883900516340283
+    },
+    {
+      "dimension": "sector",
+      "segment": "Health care",
+      "loans_2023": 4389,
+      "loss_rate_2023": 0.002161069426556337,
+      "loss_rate_2010_2019": 0.002093476162210276,
+      "times_usual": 1.032287572968921
+    },
+    {
+      "dimension": "sector",
+      "segment": "Hotels and restaurants",
+      "loans_2023": 6553,
+      "loss_rate_2023": 0.004963669252044572,
+      "loss_rate_2010_2019": 0.0033266112112880645,
+      "times_usual": 1.49210981890566
+    },
+    {
+      "dimension": "sector",
+      "segment": "Information and media",
+      "loans_2023": 449,
+      "loss_rate_2023": 0.02578763946659351,
+      "loss_rate_2010_2019": 0.0030852636512745907,
+      "times_usual": 8.358326023754913
+    },
+    {
+      "dimension": "sector",
+      "segment": "Manufacturing",
+      "loans_2023": 3010,
+      "loss_rate_2023": 0.004380313445655712,
+      "loss_rate_2010_2019": 0.0029745610813001746,
+      "times_usual": 1.4725915272652885
+    },
+    {
+      "dimension": "sector",
+      "segment": "Other services",
+      "loans_2023": 4682,
+      "loss_rate_2023": 0.005064262554296287,
+      "loss_rate_2010_2019": 0.004207071317313812,
+      "times_usual": 1.2037501084079045
+    },
+    {
+      "dimension": "sector",
+      "segment": "Professional services",
+      "loans_2023": 4610,
+      "loss_rate_2023": 0.007262462527793396,
+      "loss_rate_2010_2019": 0.004746442387725371,
+      "times_usual": 1.530085469187328
+    },
+    {
+      "dimension": "sector",
+      "segment": "Real estate and rental",
+      "loans_2023": 1284,
+      "loss_rate_2023": 0.004492790021438381,
+      "loss_rate_2010_2019": 0.0016375474839551254,
+      "times_usual": 2.7436090039887358
+    },
+    {
+      "dimension": "sector",
+      "segment": "Retail trade",
+      "loans_2023": 6129,
+      "loss_rate_2023": 0.007289922206436002,
+      "loss_rate_2010_2019": 0.003988399566766336,
+      "times_usual": 1.8277813153877238
+    },
+    {
+      "dimension": "sector",
+      "segment": "Transport and warehousing",
+      "loans_2023": 3326,
+      "loss_rate_2023": 0.020011016247665873,
+      "loss_rate_2010_2019": 0.008153584146712077,
+      "times_usual": 2.4542601005393796
+    },
+    {
+      "dimension": "sector",
+      "segment": "Wholesale trade",
+      "loans_2023": 2234,
+      "loss_rate_2023": 0.009406862745845986,
+      "loss_rate_2010_2019": 0.004466455669872513,
+      "times_usual": 2.1061135363545405
+    }
+  ],
+  "same_mix": {
+    "loss_rate_2010_2019": 0.003910022845016744,
+    "loss_rate_2023": 0.0067969033429584194,
+    "loss_rate_2023_same_mix": 0.007937410954757553,
+    "share_of_mix_covered": 1.0
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "Age Months = 36": {
+    "total": {
+      "Loans": 808187,
+      "Approved Amount": 359161125061.0,
+      "Charged Off Amount to Date": 6466273054.46,
+      "Loss Rate to Date (not comparable)": 0.018003822249308767,
+      "Loss Rate at Age": 0.0038165004061067338,
+      "Comparable Years": 14,
+      "Gap Worst to Best Year": 0.005466070180998071,
+      "Usual Loss Rate at Age": 0.0038265380385560225
+    },
+    "Vintage = FY2023": {
+      "Loans": 50251,
+      "Approved Amount": 24489063200.0,
+      "Charged Off Amount to Date": 238106035.18,
+      "Loss Rate to Date (not comparable)": 0.009722954007485268,
+      "Loss Rate at Age": 0.0067969033429584194,
+      "Comparable Years": 1,
+      "Gap Worst to Best Year": 0.0,
+      "Usual Loss Rate at Age": 0.0038265380385560225
+    },
+    "Loan Size = 1. Up to 50K": {
+      "Loans": 237698,
+      "Approved Amount": 6899368200.0,
+      "Charged Off Amount to Date": 386019224.05,
+      "Loss Rate to Date (not comparable)": 0.0559499381479597,
+      "Loss Rate at Age": 0.02370197912454042,
+      "Comparable Years": 14,
+      "Gap Worst to Best Year": 0.03726137350056377,
+      "Usual Loss Rate at Age": 0.022168281347167154
+    },
+    "Sector = Transport and warehousing": {
+      "Loans": 44277,
+      "Approved Amount": 11073756200.0,
+      "Charged Off Amount to Date": 297033982.54,
+      "Loss Rate to Date (not comparable)": 0.026823236594282256,
+      "Loss Rate at Age": 0.008617246170594199,
+      "Comparable Years": 14,
+      "Gap Worst to Best Year": 0.017357669491192308,
+      "Usual Loss Rate at Age": 0.007595988584913743
+    },
+    "Vintage = FY2010 and Programme = SBA Express": {
+      "Loans": 16871,
+      "Approved Amount": 1273931500.0,
+      "Charged Off Amount to Date": 56373260.91,
+      "Loss Rate to Date (not comparable)": 0.0442514066965139,
+      "Loss Rate at Age": 0.009811915844768733,
+      "Comparable Years": 1,
+      "Gap Worst to Best Year": 0.0,
+      "Usual Loss Rate at Age": 0.01004877765869033
+    }
+  },
+  "Age Months = 60": {
+    "total": {
+      "Loans": 808187,
+      "Approved Amount": 359161125061.0,
+      "Charged Off Amount to Date": 6466273054.46,
+      "Loss Rate to Date (not comparable)": 0.018003822249308767,
+      "Loss Rate at Age": 0.010961418667122481,
+      "Comparable Years": 12,
+      "Gap Worst to Best Year": 0.008405471146756903,
+      "Usual Loss Rate at Age": 0.012077561303078405
+    },
+    "Vintage = FY2023": {
+      "Loans": 50251,
+      "Approved Amount": 24489063200.0,
+      "Charged Off Amount to Date": 238106035.18,
+      "Loss Rate to Date (not comparable)": 0.009722954007485268,
+      "Loss Rate at Age": null,
+      "Comparable Years": 0,
+      "Gap Worst to Best Year": null,
+      "Usual Loss Rate at Age": 0.012077561303078405
+    },
+    "Loan Size = 1. Up to 50K": {
+      "Loans": 237698,
+      "Approved Amount": 6899368200.0,
+      "Charged Off Amount to Date": 386019224.05,
+      "Loss Rate to Date (not comparable)": 0.0559499381479597,
+      "Loss Rate at Age": 0.043348954097082726,
+      "Comparable Years": 12,
+      "Gap Worst to Best Year": 0.02355158621644658,
+      "Usual Loss Rate at Age": 0.04360476435415817
+    },
+    "Sector = Transport and warehousing": {
+      "Loans": 44277,
+      "Approved Amount": 11073756200.0,
+      "Charged Off Amount to Date": 297033982.54,
+      "Loss Rate to Date (not comparable)": 0.026823236594282256,
+      "Loss Rate at Age": 0.018465527450111804,
+      "Comparable Years": 12,
+      "Gap Worst to Best Year": 0.01743767307594158,
+      "Usual Loss Rate at Age": 0.018155143855718196
+    },
+    "Vintage = FY2010 and Programme = SBA Express": {
+      "Loans": 16871,
+      "Approved Amount": 1273931500.0,
+      "Charged Off Amount to Date": 56373260.91,
+      "Loss Rate to Date (not comparable)": 0.0442514066965139,
+      "Loss Rate at Age": 0.024185949903899856,
+      "Comparable Years": 1,
+      "Gap Worst to Best Year": 0.0,
+      "Usual Loss Rate at Age": 0.0246309796799363
+    }
+  }
+}

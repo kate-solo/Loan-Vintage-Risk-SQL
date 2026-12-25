@@ -1,0 +1,58 @@
+models:
+  - name: stg_loans
+    columns:
+      - name: loan_id
+        data_tests: [unique, not_null]
+      - name: approval_date
+        data_tests: [not_null]
+  - name: dim_vintage
+    columns:
+      - name: fiscal_year
+        data_tests: [unique, not_null]
+  - name: dim_sector
+    columns:
+      - name: sector_id
+        data_tests: [unique, not_null]
+  - name: dim_age
+    columns:
+      - name: age_months
+        data_tests: [unique]
+  - name: fct_loan
+    description: One row per 7(a) loan that was paid out.
+    columns:
+      - name: loan_id
+        data_tests: [unique, not_null]
+      - name: sector_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('dim_sector'), field: sector_id}
+      - name: fiscal_year
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_vintage'), field: fiscal_year}
+
+unit_tests:
+  - name: young_years_are_not_called_good
+    description: A loan year observed for 24 months lost 10 of 100 at month 12. At month 24 it is still comparable, at month 25 the curve must be marked as not observed.
+    model: vintage_curve
+    given:
+      - input: ref('dim_vintage')
+        rows:
+          - {fiscal_year: 2024, months_observed: 24}
+      - input: ref('dim_age')
+        rows:
+          - {age_months: 11}
+          - {age_months: 12}
+          - {age_months: 24}
+          - {age_months: 25}
+      - input: ref('fct_loan')
+        rows:
+          - {loan_id: 1, fiscal_year: 2024, approved_amount: 60, charged_off_amount: 10, age_at_charge_off: 12}
+          - {loan_id: 2, fiscal_year: 2024, approved_amount: 40, charged_off_amount: 0, age_at_charge_off: null}
+    expect:
+      rows:
+        - {fiscal_year: 2024, age_months: 11, is_fully_observed: true, loss_rate: 0.0, share_of_loans_charged_off: 0.0}
+        - {fiscal_year: 2024, age_months: 12, is_fully_observed: true, loss_rate: 0.1, share_of_loans_charged_off: 0.5}
+        - {fiscal_year: 2024, age_months: 24, is_fully_observed: true, loss_rate: 0.1, share_of_loans_charged_off: 0.5}
+        - {fiscal_year: 2024, age_months: 25, is_fully_observed: false, loss_rate: 0.1, share_of_loans_charged_off: 0.5}

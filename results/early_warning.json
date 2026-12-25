@@ -1,0 +1,249 @@
+{
+  "visible_from": [
+    {
+      "fiscal_year": 2010,
+      "visible_from_age": 59,
+      "oldest_age": 84,
+      "loss_rate_at_oldest_age": 0.032485242349107754,
+      "times_usual": 1.6005807826278202
+    },
+    {
+      "fiscal_year": 2011,
+      "visible_from_age": null,
+      "oldest_age": 84,
+      "loss_rate_at_oldest_age": 0.021933999733974724,
+      "times_usual": 1.0216938849460342
+    },
+    {
+      "fiscal_year": 2012,
+      "visible_from_age": null,
+      "oldest_age": 84,
+      "loss_rate_at_oldest_age": 0.019750102495441478,
+      "times_usual": 0.9096849934190244
+    },
+    {
+      "fiscal_year": 2013,
+      "visible_from_age": null,
+      "oldest_age": 84,
+      "loss_rate_at_oldest_age": 0.017055410209626174,
+      "times_usual": 0.7748818978852297
+    },
+    {
+      "fiscal_year": 2014,
+      "visible_from_age": null,
+      "oldest_age": 84,
+      "loss_rate_at_oldest_age": 0.017682470914393414,
+      "times_usual": 0.8059224098313446
+    },
+    {
+      "fiscal_year": 2015,
+      "visible_from_age": null,
+      "oldest_age": 84,
+      "loss_rate_at_oldest_age": 0.019294729503429038,
+      "times_usual": 0.886644310549919
+    },
+    {
+      "fiscal_year": 2016,
+      "visible_from_age": null,
+      "oldest_age": 84,
+      "loss_rate_at_oldest_age": 0.01946052179973695,
+      "times_usual": 0.8950205536872324
+    },
+    {
+      "fiscal_year": 2017,
+      "visible_from_age": null,
+      "oldest_age": 84,
+      "loss_rate_at_oldest_age": 0.022678433305596078,
+      "times_usual": 1.0604556954255304
+    },
+    {
+      "fiscal_year": 2018,
+      "visible_from_age": null,
+      "oldest_age": 84,
+      "loss_rate_at_oldest_age": 0.023784922317076056,
+      "times_usual": 1.1186265768854344
+    },
+    {
+      "fiscal_year": 2019,
+      "visible_from_age": null,
+      "oldest_age": 84,
+      "loss_rate_at_oldest_age": 0.021022593182146783,
+      "times_usual": 0.9746427668980882
+    },
+    {
+      "fiscal_year": 2020,
+      "visible_from_age": null,
+      "oldest_age": 72,
+      "loss_rate_at_oldest_age": 0.010366189333091948,
+      "times_usual": 0.6067740024495107
+    },
+    {
+      "fiscal_year": 2021,
+      "visible_from_age": null,
+      "oldest_age": 60,
+      "loss_rate_at_oldest_age": 0.006689600071231919,
+      "times_usual": 0.5538866583543511
+    },
+    {
+      "fiscal_year": 2022,
+      "visible_from_age": null,
+      "oldest_age": 48,
+      "loss_rate_at_oldest_age": 0.00873241464736094,
+      "times_usual": 1.1609945049055876
+    },
+    {
+      "fiscal_year": 2023,
+      "visible_from_age": 12,
+      "oldest_age": 36,
+      "loss_rate_at_oldest_age": 0.0067969033429584194,
+      "times_usual": 1.776253959708001
+    },
+    {
+      "fiscal_year": 2024,
+      "visible_from_age": null,
+      "oldest_age": 24,
+      "loss_rate_at_oldest_age": 0.0012488850859583103,
+      "times_usual": 1.0328397956001463
+    },
+    {
+      "fiscal_year": 2025,
+      "visible_from_age": null,
+      "oldest_age": 12,
+      "loss_rate_at_oldest_age": 5.104154293752388e-05,
+      "times_usual": 0.6212098566464471
+    }
+  ],
+  "alarm_history": [
+    {
+      "fiscal_year": 2010,
+      "times_usual_at_18": 1.2342146082987224,
+      "times_usual_at_60": 1.2498443054179569,
+      "alarm_at_18": false,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2011,
+      "times_usual_at_18": 0.6327880985894944,
+      "times_usual_at_60": 1.003178127466009,
+      "alarm_at_18": false,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2012,
+      "times_usual_at_18": 0.414510304077069,
+      "times_usual_at_60": 0.919629290500506,
+      "alarm_at_18": false,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2013,
+      "times_usual_at_18": 0.6136730109650621,
+      "times_usual_at_60": 0.7765926783596027,
+      "alarm_at_18": false,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2014,
+      "times_usual_at_18": 1.0000474597369187,
+      "times_usual_at_60": 0.9122296765372043,
+      "alarm_at_18": false,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2015,
+      "times_usual_at_18": 0.784758594316273,
+      "times_usual_at_60": 0.9927082945231411,
+      "alarm_at_18": false,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2016,
+      "times_usual_at_18": 1.5148000909292394,
+      "times_usual_at_60": 0.9448944827143637,
+      "alarm_at_18": true,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2017,
+      "times_usual_at_18": 1.3758530587796565,
+      "times_usual_at_60": 1.0680207878308072,
+      "alarm_at_18": true,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2018,
+      "times_usual_at_18": 1.637260776447787,
+      "times_usual_at_60": 1.0636277300715518,
+      "alarm_at_18": true,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2019,
+      "times_usual_at_18": 0.7920939978597777,
+      "times_usual_at_60": 1.0692746265788577,
+      "alarm_at_18": false,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2020,
+      "times_usual_at_18": 0.048746261942901166,
+      "times_usual_at_60": 0.6519255325710345,
+      "alarm_at_18": false,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2021,
+      "times_usual_at_18": 0.11852776995747052,
+      "times_usual_at_60": 0.5538866583543511,
+      "alarm_at_18": false,
+      "really_bad_at_60": false
+    },
+    {
+      "fiscal_year": 2022,
+      "times_usual_at_18": 0.9223947347888349,
+      "times_usual_at_60": null,
+      "alarm_at_18": false,
+      "really_bad_at_60": null
+    },
+    {
+      "fiscal_year": 2023,
+      "times_usual_at_18": 1.7235150638643117,
+      "times_usual_at_60": null,
+      "alarm_at_18": true,
+      "really_bad_at_60": null
+    },
+    {
+      "fiscal_year": 2024,
+      "times_usual_at_18": 1.2729721486189418,
+      "times_usual_at_60": null,
+      "alarm_at_18": true,
+      "really_bad_at_60": null
+    }
+  ],
+  "signal_by_segment": [
+    {
+      "early_months": 12,
+      "years": 12,
+      "segments": 473,
+      "rank_correlation": 0.5619891219544398,
+      "weakest_year": 0.32252821940323345,
+      "random_order": -0.02090729704563148
+    },
+    {
+      "early_months": 18,
+      "years": 12,
+      "segments": 473,
+      "rank_correlation": 0.7454169554182033,
+      "weakest_year": 0.5839367205866995,
+      "random_order": -0.019748755537753057
+    },
+    {
+      "early_months": 24,
+      "years": 12,
+      "segments": 473,
+      "rank_correlation": 0.8060463707646718,
+      "weakest_year": 0.7460219376092808,
+      "random_order": -0.023171174547528168
+    }
+  ]
+}

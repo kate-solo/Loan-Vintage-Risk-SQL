@@ -1,0 +1,25 @@
+name: loan_vintage
+version: "1.0.0"
+profile: loan_vintage
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+vars:
+  loans_path: data/part*.parquet
+  # The newest fiscal year that is fully observed at the comparison age is 2023 (36 months to 30 September 2026).
+  comparison_age: 36
+  long_age: 60
+  min_segment_loans: 300
+
+models:
+  loan_vintage:
+    +materialized: table
+    +static_analysis: "off"
+    staging:
+      +materialized: view
+
+seeds:
+  loan_vintage:
+    sector:
+      +column_types: {naics2: varchar}

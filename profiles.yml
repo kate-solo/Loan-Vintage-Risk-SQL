@@ -1,0 +1,9 @@
+loan_vintage:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('VINTAGE_DB', 'vintage.duckdb') }}"
+      threads: 1
+      settings:
+        memory_limit: 1500MB
